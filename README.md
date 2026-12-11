@@ -1,6 +1,6 @@
-# ❄️ Programmer from Arendelle
+# ❄️ Hi, I'm Anna from Arendelle!
 
-> Building cool things in a frozen kingdom. 🧊
+> I like chocolate, big adventures, and my sister Elsa—preferably all three at once! 🍫❄️
 
 ---
 
