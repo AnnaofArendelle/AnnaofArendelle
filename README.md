@@ -1,4 +1,4 @@
-# ❄️ Hi, I'm Anna from Arendelle!
+# ❄️ Hi, I'm Anna — from Arendelle!
 
 > I like chocolate, big adventures, and my sister Elsa—preferably all three at once! 🍫❄️
 
